@@ -1,0 +1,2 @@
+# NumericalMethodsAndOptimization_Project
+Project repository for Numerical Methods And Optimization laboratory classes
